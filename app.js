@@ -1,8 +1,10 @@
 const fs = require("fs");
 
+//ex1
+
 // fs.writeFileSync("example.txt", "Hello20000");
 // fs.appendFileSync("example.txt", "\nmore tex");
-// const data = fs.readFileSync("example.txt", "utf8");
+//const data = fs.readFileSync("example.txt", "utf8");
 
 //ex2
 
@@ -78,3 +80,17 @@ const users = [
     age: 26,
   },
 ];
+
+//יש ליצור 10 קבצים
+//ל10 הקבצים הללו יש לקרוא בשמות היוזרים
+//בתוך כל קובץ יש לשים את פרטי היוזרים
+
+// users.forEach((user) => {
+//   fs.writeFileSync(
+//     `${user.firstName}_${user.lastName}.json`,
+//     JSON.stringify(user)
+//   );
+// });
+
+//ex3
+fs.mkdirSync("myFolder", { recursive: true });
